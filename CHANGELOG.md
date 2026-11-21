@@ -1,3 +1,15 @@
+## v3.43.0 — Inlognaam zichtbaar in Beheer › Gebruikers
+
+Aanleiding: Gerwin was zijn wachtwoord kwijt; na de reset was zijn
+inlognaam nergens in de app af te lezen (21 nov 2026). Besluit Sierk
+(JA BOUWEN, 21 nov 2026).
+
+- Onder elke gebruiker staat "Inlognaam: …", precies zoals hij hem intypt.
+  Bij een @rooster.intern-adres alleen het deel vóór de @ (het inlogscherm
+  plakt de rest er zelf achter); bij een ander adres het hele adres.
+- `inlogNaam()` in `app/helpers.js`, met unit-test.
+- Niet veranderd: inloggen zelf, accounts, rechten.
+
 ## v3.42.0 — Vinkje "Letter zwart" per functie
 
 Aanleiding: rood is een twijfelgeval voor de letterkleur (Sierk en Gerwin,
