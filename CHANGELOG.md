@@ -1,3 +1,10 @@
+## v3.46.2 — firebase-admin 14.6.0 in de serverfuncties
+
+Aanleiding: `/onderhoud` van pc-wacht (13 dec 2026): firebase-admin 14.5.0 →
+14.6.0, kleine stap. Besluit Sierk (JA BOUWEN, 13 dec 2026, plan C). Alleen
+`Rooster-functions/functions/package.json` en `package-lock.json`; in de lock
+veranderde alleen firebase-admin. Geen andere wijziging; bevat 3.46.1.
+
 ## v3.46.1 — Kolom R ook op de telefoon begrensd; tekst van P, Q, R in de regel
 
 Aanleiding: Sierk in test (10 dec 2026): "R in 2026 is nog steeds te breed
